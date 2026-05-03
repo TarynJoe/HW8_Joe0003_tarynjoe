@@ -81,12 +81,12 @@ class Program
                 else if (wrapper.Current.WeatherCode >= 71 && wrapper.Current.WeatherCode <= 75)
                 {
                     condition = "Snowy";
-
                 }
                 else
                 {
                     condition = "Cloudy";
                 }
+
                 Console.WriteLine($"--- Report for {city.ToUpper()} ---");
                 Console.WriteLine($"Condition:   {condition}");
                 Console.WriteLine($"Actual Temp: {wrapper.Current.Temperature} °C / {tempF:F1} °F");
@@ -94,7 +94,6 @@ class Program
                 Console.WriteLine($"Humidity:    {wrapper.Current.Humidity}%");
                 Console.WriteLine($"Wind speed:  {wrapper.Current.WindSpeed} km/h / {windMph:F1} mph");
                 Console.WriteLine("-------------------------------");
-                // ....more
             }
 
             catch (Exception ex)
